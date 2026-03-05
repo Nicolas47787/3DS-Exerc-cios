@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Segundo Site-Aula 02</title>
+</head>
+
+<body>
+
+<header>
+  <h1>Olá, eu sou o [Nicolas]</h1>
+  <p>Estudante de Desenvolvimento de Sistemas e entusiasta de tecnologia.</p>
+</header>
+
+<hr>
+
+<section>
+  <h2>Sobre Mim</h2>
+  <p>Estou aprendendo HTML para criar meus próprios projetos e entender como a internet funciona.</p>
+  <p>Adoro resolver problemas e aprender coisas novas todos os dias.</p>
+</section>
+
+</section>
+   <h2>Meus Interesses</h2>
+   <ul>
+     <li>Programação(Python e JavaScript)</li>
+     <li>Seguranç da Infomação</li>
+     <li>Jogos de Tabuleiro<li/>
+     <li>Praticar Esportes</li>
+     </ul>
+ </section>
+
+ <section>
+   <h2>Redes Socias e Contatos</h2>
+   <p>Você pode me encontrar nos links abaixo:</p>
+
+   <p>Meu GitHub:"https://github.com/Nicolas47787"<a href="target="_blank">Clique aqui para ver meus codigos</a>
+   </p>
+
+   <p>E-mail:
+      <a href="mailto:00001118366013SP@aluno.educacao.sp.gov.br">Enviar um e-mail</a>
+   
+   </p>
+ </section>
+ 
+  <hr>
+
+  <footer>
+    <p>Pagína criadda durante a aula de intrudução ao HTML - Março de 2026</p>
+  </footer>
+     
+  </body>
+  </html>
+
+     
+                
